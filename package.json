@@ -1,0 +1,19 @@
+{
+  "name": "mcwe-java-bedrock-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isolated WebSocket <-> TCP bridge connecting Minecraft Web to Paper + GeyserMC/Floodgate servers.",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check blockMap.js && node --check index.js"
+  },
+  "dependencies": {
+    "minecraft-protocol": "^1.54.0",
+    "ws": "^8.18.0"
+  }
+}
